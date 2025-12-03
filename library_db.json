@@ -1,0 +1,57 @@
+{
+  "books": {
+    "978-0135166307": {
+      "isbn": "978-0135166307",
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "total_copies": 3,
+      "available_copies": 1
+    },
+    "978-1492056305": {
+      "isbn": "978-1492056305",
+      "title": "Designing Data-Intensive Applications",
+      "author": "Martin Kleppmann",
+      "total_copies": 1,
+      "available_copies": 0
+    }
+  },
+  "members": {
+    "1": {
+      "member_id": 1,
+      "name": "Alice",
+      "max_borrow": 3
+    },
+    "2": {
+      "member_id": 2,
+      "name": "Bob",
+      "max_borrow": 3
+    },
+    "3": {
+      "member_id": 3,
+      "name": "zinou",
+      "max_borrow": 3
+    }
+  },
+  "records": {
+    "1": {
+      "record_id": 1,
+      "isbn": "978-1492056305",
+      "member_id": 1,
+      "borrow_date": "2025-11-15",
+      "due_date": "2025-11-29",
+      "return_date": null
+    },
+    "2": {
+      "record_id": 2,
+      "isbn": "978-0135166307",
+      "member_id": 1,
+      "borrow_date": "2025-11-22",
+      "due_date": "2025-12-06",
+      "return_date": null
+    }
+  },
+  "meta": {
+    "_next_member_id": 4,
+    "_next_record_id": 3
+  }
+}
